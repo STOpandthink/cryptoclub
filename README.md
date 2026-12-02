@@ -1,3 +1,11 @@
+# New setup with Backtrader
+
+Then install Backtrader (https://github.com/mementum/backtrader)
+
+```
+python3 -m pip install backtrader, jupyterlab, matplotlib, yfinance
+```
+
 # Setup
 
 Install python (latest version). Use: https://docs.python.org/3/using/mac.html
@@ -39,5 +47,5 @@ Same, but now with a walk-forward step!
 
 # Alexei TODOs
 
-* Create WF for `2026_10_14c_mom_mr_yf.ipynb`
+* Use CCXT
 * Consider using `yahooquery`? Are there official price dumps from exchanges? Or maybe just use their APIs directly?
